@@ -2,10 +2,10 @@
   "schema": 1,
   "product": "multibook",
   "channel": "stable",
-  "version": "0.6.51",
-  "date": "2026-11-26",
-  "notes": "# Multibook 0.6.51 — nouveautés\n\n- **Coller** : une réponse copiée depuis Gemini, ChatGPT ou Claude se colle proprement : ses formules ($x^2$, $$…$$) deviennent de vraies formules, son gras, ses titres, ses listes et ses tableaux ceux de la feuille, sans dollars ni balises visibles ; un prix (« 5 $ ») reste un prix.\n- **Cahiers** : le bouton « Document » du volet crée un document texte, un classeur ou une présentation dans le cahier (les mêmes que dans la Bureautique) ; il s'enregistre avec le cahier et se rouvre tel quel.\n- **PDF** : le texte d'un PDF annoté se sélectionne à la souris ; une petite barre propose alors de le surligner, le souligner, le barrer, d'en changer la couleur, de le supprimer (masqué d'un cache blanc) ou de le modifier (une zone de texte reprend la ligne, à sa place).\n- **PDF** : un double-clic sur la page pose une zone de texte ; le simple clic sert désormais à sélectionner.\n- **PDF** : le texte des zones de texte grandit et rétrécit avec le zoom, même mis en taille depuis le ruban.\n- **Cahiers** : le PDF qu'on lisait dans un cahier revient au retour de la bureautique et au redémarrage (après une mise à jour aussi), au lieu de la dernière feuille.\n- **PDF** : le menu « // » marche dans les zones de texte d'un PDF annoté (symboles, date, tableaux de signes et de variations, courbes, figures…), et un symbole ou une formule choisis dans leur fenêtre arrivent dans la zone où l'on écrit, plus dans la feuille cachée dessous.\n- **Menu « // »** : le nom qui correspond à ce qu'on tape passe en tête (« //pi » donne π, plus le circuit électrique), et l'espace tapée avant « // » est gardée.\n- **PDF vers .docx** : les fractions deviennent de vraies équations de Word dans leur ligne, au lieu d'images posées à côté ; un encadré à étiquette (« Définition », « Propriété ») reste une seule case, ses phrases d'un bloc ; un tableau posé dans un cadre garde toutes ses colonnes ; le signe degré des cours en LaTeX est repris (« 180° »).\n- **PDF** : un PDF du cahier se rouvre à la page, à l'endroit et au zoom où on l'avait laissé, après un passage par une feuille, par la bureautique ou un redémarrage.",
-  "page": "https://github.com/OneDrop3D/mises-a-jour/releases/tag/multibook-v0.6.51",
+  "version": "0.6.52",
+  "date": "2026-11-28",
+  "notes": "# Multibook 0.6.52 — nouveautés\n\n- **Documents** : un document Word ou OpenDocument (un PDF converti aussi) garde sa police et sa taille de texte quand on l'enregistre ; rouvert, il passait à la police de Multibook, plus grande, et prenait des pages en plus (9 au lieu de 5).\n- **PDF vers document** : les lignes restent à leur place sur la page, comme dans le PDF ; une puce ou un titre d'une autre police faisait glisser toute la suite de la page, jusqu'à une ligne en bas.\n- **PDF vers document** : un titre souligné d'un seul trait garde son soulignement jusqu'au bout, même quand il mêle plusieurs tailles (« (TEMPO DU PROJET) »).\n- **PDF** : zoomer un PDF ouvert dans un cahier ne fait plus clignoter les pages en blanc ; la page garde son dessin jusqu'à ce que la version nette la remplace d'un coup.\n- **PDF** : Cmd + et Cmd − agrandissent le PDF qu'on regarde (dans un cahier comme dans la Bureautique, aussi depuis le menu sous Windows), plus toute la fenêtre.\n- **PDF** : dans un PDF de cahier, le pincement agrandit la page telle quelle pendant le geste, sans à-coups même dans un long document, puis la redessine nette ; la page lue passe en premier, puis la précédente et la suivante, qui ne restent plus blanches à fort zoom.\n- **PDF vers document** : le cartouche répété en haut de chaque page (logo, titre, « 1/5 ») devient l'en-tête du document, avec un numéro de page et un nombre de pages qui se mettent à jour ; il se modifie par un double-clic sur l'en-tête et reste tel quel en .odt comme en .docx.\n- **Documents** : un en-tête « 1/5 » fait d'un numéro de page et d'un nombre de pages ne s'affiche plus « 1 / 5/5 » ; les paragraphes d'un en-tête ou d'un pied de page n'ont plus d'espace en trop, ni ses tableaux de double trait entre les cases.",
+  "page": "https://github.com/OneDrop3D/mises-a-jour/releases/tag/multibook-v0.6.52",
   "files": {
     "macos-arm64": {
       "url": "https://github.com/OneDrop3D/mises-a-jour/releases/download/multibook-v0.6.51/Multibook-0.6.51-mac-arm64.dmg",
@@ -14,10 +14,10 @@
       "sha256": "bce7b881bb75a15f138be7c8d81a847ea6611d472f21b44d031578f5610ed10c"
     },
     "windows-x64": {
-      "url": "https://github.com/OneDrop3D/mises-a-jour/releases/download/multibook-v0.6.51/Multibook-0.6.51-windows-x64-installateur.exe",
-      "name": "Multibook-0.6.51-windows-x64-installateur.exe",
-      "size": 12060656,
-      "sha256": "e3832c8476e74a3b16ce267fca29a0a1194023100a299cfcdf5384dae3ff9de0"
+      "url": "https://github.com/OneDrop3D/mises-a-jour/releases/download/multibook-v0.6.52/Multibook-0.6.52-windows-x64-installateur.exe",
+      "name": "Multibook-0.6.52-windows-x64-installateur.exe",
+      "size": 12073672,
+      "sha256": "43e28c288ff22bb06988002a6ec381f6e5e9b9534af375fb12228423b3b6661c"
     },
     "android-arm64": {
       "url": "https://github.com/OneDrop3D/mises-a-jour/releases/download/multibook-v0.6.20/Multibook-0.6.20-android.apk",
