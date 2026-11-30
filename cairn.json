@@ -12,6 +12,18 @@
       "name": "Cairn-0.1.2-mac-arm64.dmg",
       "size": 6699567,
       "sha256": "4eac1cea23ea320ac9e6755bc5a6a7ce4c2e8c5c7849485467813f5089ebd12a"
+    },
+    "linux-x64-appimage": {
+      "url": "https://github.com/OneDrop3D/mises-a-jour/releases/download/cairn-v0.1.2/Cairn_0.1.2_amd64.AppImage",
+      "name": "Cairn_0.1.2_amd64.AppImage",
+      "size": 85740024,
+      "sha256": "83e5b3373c1f50c02b8c391f9c149ab585eff399fbad74ea31da616787589d2f"
+    },
+    "linux-x64-deb": {
+      "url": "https://github.com/OneDrop3D/mises-a-jour/releases/download/cairn-v0.1.2/Cairn_0.1.2_amd64.deb",
+      "name": "Cairn_0.1.2_amd64.deb",
+      "size": 7521104,
+      "sha256": "c49cf87bc7a7fcdfa6473749a41f47b80d04f976ccf09cda8f302271df1b1987"
     }
   }
 }
