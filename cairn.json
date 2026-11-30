@@ -24,6 +24,12 @@
       "name": "Cairn_0.1.2_amd64.deb",
       "size": 7521104,
       "sha256": "c49cf87bc7a7fcdfa6473749a41f47b80d04f976ccf09cda8f302271df1b1987"
+    },
+    "windows-x64": {
+      "url": "https://github.com/OneDrop3D/mises-a-jour/releases/download/cairn-v0.1.2/Cairn_0.1.2_x64-setup.exe",
+      "name": "Cairn_0.1.2_x64-setup.exe",
+      "size": 5475618,
+      "sha256": "33381715d5cb3bdef7aec233bb19ce7a7a0b8977ef948d2d493a657ef66d8a58"
     }
   }
 }
