@@ -14,16 +14,16 @@
       "sha256": "1a31a6a58169edeed4bdf9ba98e16943fe52bef922e8c203c2c3a0c6ed86fd5f"
     },
     "linux-x64-appimage": {
-      "url": "https://github.com/OneDrop3D/mises-a-jour/releases/download/cairn-v0.1.3/Cairn_0.1.3_amd64.AppImage",
-      "name": "Cairn_0.1.3_amd64.AppImage",
-      "size": 88660472,
-      "sha256": "0df8eda9f5dfc48a49169d74d270229f98cfe87c7f65559880308ecd90cadb20"
+      "url": "https://github.com/OneDrop3D/mises-a-jour/releases/download/cairn-v0.1.4/Cairn_0.1.4_amd64.AppImage",
+      "name": "Cairn_0.1.4_amd64.AppImage",
+      "size": 89569784,
+      "sha256": "ccaf0ec28bdf62bbf29b28d77a1b1ba669c55b34fae8ac4e5ad94bbd380f04bf"
     },
     "linux-x64-deb": {
-      "url": "https://github.com/OneDrop3D/mises-a-jour/releases/download/cairn-v0.1.3/Cairn_0.1.3_amd64.deb",
-      "name": "Cairn_0.1.3_amd64.deb",
-      "size": 11108392,
-      "sha256": "9582a9537243e9e00b039c6d4b5058038931cd4fef47abe73e2243aa79c6eed9"
+      "url": "https://github.com/OneDrop3D/mises-a-jour/releases/download/cairn-v0.1.4/Cairn_0.1.4_amd64.deb",
+      "name": "Cairn_0.1.4_amd64.deb",
+      "size": 12153682,
+      "sha256": "2fb4f133afd6614a98244674a87c5172036701fa2c1180edfa81d467848382d8"
     },
     "windows-x64": {
       "url": "https://github.com/OneDrop3D/mises-a-jour/releases/download/cairn-v0.1.4/Cairn_0.1.4_x64-setup.exe",
