@@ -2,16 +2,16 @@
   "schema": 1,
   "product": "cairn",
   "channel": "stable",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "date": "2026-12-01",
-  "notes": "# Cairn 0.1.3 — nouveautés\n\n- **Images dans la mémoire** : importez des photos et des captures ; elles se retrouvent par leur nom, et par une simple phrase une fois Clipstral (Mistral) installé d'un clic, sur l'appareil, sans rien envoyer.\n- **Modèles trouvés partout** : Cairn trouve vos modèles GGUF dans Ollama (Inkling, Qwen…), LM Studio, Jan, votre dossier personnel et les dossiers que vous ajoutez ; llama.cpp s'installe d'un clic et répartit seul le modèle entre carte graphique et mémoire.\n- **Modèles de service proposés d'office** : Jina pour chercher dans la mémoire, Clipstral (Mistral) pour observer les images.\n- **Mise à jour automatique** : Cairn vérifie les nouvelles versions et installe la mise à jour d'un clic.",
-  "page": "https://github.com/OneDrop3D/mises-a-jour/releases/tag/cairn-v0.1.3",
+  "notes": "# Cairn 0.1.4 — nouveautés\n\n- **Modèles de cet appareil** : la liste des modèles à charger parcourt aussi Ollama, LM Studio et le cache Hugging Face.\n- **Client et hub** : un client propose dans « Discuter » les modèles, routes et surnoms de son hub (le PC de jeux) ; s'il n'y a qu'un appareil lié, il devient le hub suivi tout seul.\n- **Scan** (Appareils › Scanner) : ce qui est prêt sur cet appareil et sur le hub, et ce qu'il reste à faire, avec un lien vers l'endroit où le régler.\n- **Énergie** : veille « éveillée » (le système ne s'endort pas, l'écran peut s'éteindre), « toujours allumé » ou normale ; réveil du hub endormi (Wake-on-LAN).\n- **Mode jeu** : pendant un jeu (plein écran détecté sous Windows, ou programmes de la liste), Cairn décharge ses modèles et n'utilise plus les moteurs locaux ; il reprend à la fin.\n- **Tâches et rappels** : un moment écrit en français (« demain à 14h », « dans 2 heures ») est reconnu, notification à l'heure.\n- **Bulle de capture rapide** (Ctrl/Cmd + Maj + Espace) : une note, un lien Instagram (rangé comme Reel) ou une question ; rappel créé si un moment est reconnu.\n- **Instagram** : import de l'export officiel du compte (liens, auteurs, dates), sans connexion à Instagram.\n- **Enregistrements vocaux** : un dossier surveillé ; chaque nouvel enregistrement devient un souvenir « à transcrire ».\n- **Messages** : contacts (dont « prévenu seulement »), brouillons à confirmer, e-mail par SMTP, SMS ouvert dans Messages ; alertes sans spam (une fois par 24 h, 2 par jour au plus, pas la nuit).\n- **MCP** : Cairn est serveur MCP local (rechercher, ajouter un souvenir, ajouter un rappel, lister les tâches) ; chaque application s'inscrit avec un code à 4 chiffres comparé des deux côtés, des droits choisis, et se révoque.\n- **Home Assistant** : liste et appel des outils MCP, après confirmation. **Dossiers indexés** (Synology Drive, notes) : relus chaque heure.\n- **Habillage** : logo définitif « Doux » aux coins transparents (icône Windows), hermines en fond, verre à bords réfractifs sous Windows.",
+  "page": "https://github.com/OneDrop3D/mises-a-jour/releases/tag/cairn-v0.1.4",
   "files": {
     "macos-arm64": {
-      "url": "https://github.com/OneDrop3D/mises-a-jour/releases/download/cairn-v0.1.3/Cairn-0.1.3-mac-arm64.dmg",
-      "name": "Cairn-0.1.3-mac-arm64.dmg",
-      "size": 10652880,
-      "sha256": "108a182a0832c8723d4f696485a7fe9a01b3973f731660bb2a3352e3a39b89a4"
+      "url": "https://github.com/OneDrop3D/mises-a-jour/releases/download/cairn-v0.1.4/Cairn-0.1.4-mac-arm64.dmg",
+      "name": "Cairn-0.1.4-mac-arm64.dmg",
+      "size": 11326901,
+      "sha256": "1a31a6a58169edeed4bdf9ba98e16943fe52bef922e8c203c2c3a0c6ed86fd5f"
     },
     "linux-x64-appimage": {
       "url": "https://github.com/OneDrop3D/mises-a-jour/releases/download/cairn-v0.1.3/Cairn_0.1.3_amd64.AppImage",
