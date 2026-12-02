@@ -26,10 +26,10 @@
       "sha256": "2fb4f133afd6614a98244674a87c5172036701fa2c1180edfa81d467848382d8"
     },
     "windows-x64": {
-      "url": "https://github.com/OneDrop3D/mises-a-jour/releases/download/cairn-v0.1.4/Cairn_0.1.4_x64-setup.exe",
-      "name": "Cairn_0.1.4_x64-setup.exe",
-      "size": 7100229,
-      "sha256": "003ce0e52ae14701b022bc37cfa44642c4c311d4103391220ab3c24c73d39a4f"
+      "url": "https://github.com/OneDrop3D/mises-a-jour/releases/download/cairn-v0.1.5/Cairn_0.1.5_x64-setup.exe",
+      "name": "Cairn_0.1.5_x64-setup.exe",
+      "size": 7209001,
+      "sha256": "5cb15460833504ec458ff228f06f12d322c50d154aa988cbc1d2c35e829287b0"
     }
   }
 }
