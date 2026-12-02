@@ -8,10 +8,10 @@
   "page": "https://github.com/OneDrop3D/mises-a-jour/releases/tag/multibook-v0.6.53",
   "files": {
     "macos-arm64": {
-      "url": "https://github.com/OneDrop3D/mises-a-jour/releases/download/multibook-v0.6.52/Multibook-0.6.52-mac-arm64.dmg",
-      "name": "Multibook-0.6.52-mac-arm64.dmg",
-      "size": 15513218,
-      "sha256": "f564d03400ebb8454f28a4aecad547e8e3a361a8f6421bf08e6eb796c239c715"
+      "url": "https://github.com/OneDrop3D/mises-a-jour/releases/download/multibook-v0.6.53/Multibook-0.6.53-mac-arm64.dmg",
+      "name": "Multibook-0.6.53-mac-arm64.dmg",
+      "size": 15582305,
+      "sha256": "a27a6d55a779936cc4fc4b9bd5ba84da05b085866e1037fbd916e66ceff94178"
     },
     "windows-x64": {
       "url": "https://github.com/OneDrop3D/mises-a-jour/releases/download/multibook-v0.6.53/Multibook-0.6.53-windows-x64-installateur.exe",
