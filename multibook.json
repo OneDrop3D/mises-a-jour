@@ -26,22 +26,22 @@
       "sha256": "057a678cf1aa7c9bd42925b3cb5a6394c44476d2cbc2e77286d9c08fea97d305"
     },
     "linux-x64-appimage": {
-      "url": "https://github.com/OneDrop3D/mises-a-jour/releases/download/multibook-v0.6.54/Multibook_0.6.54_amd64.AppImage",
-      "name": "Multibook_0.6.54_amd64.AppImage",
-      "size": 92178936,
-      "sha256": "0aba4b4986b76919cc7957fdaea29585d577db3cc36dc810cc95a4264f765170"
+      "url": "https://github.com/OneDrop3D/mises-a-jour/releases/download/multibook-v0.6.57/Multibook_0.6.57_amd64.AppImage",
+      "name": "Multibook_0.6.57_amd64.AppImage",
+      "size": 92240376,
+      "sha256": "228128c022dfa18e75b30e139ee1eff965b2faf71d7ec62c9b0b5e0fea3a9c15"
     },
     "linux-x64-deb": {
-      "url": "https://github.com/OneDrop3D/mises-a-jour/releases/download/multibook-v0.6.54/Multibook_0.6.54_amd64.deb",
-      "name": "Multibook_0.6.54_amd64.deb",
-      "size": 14175518,
-      "sha256": "7aa6255dd1f89a7a84f45f97bf6c1f54512930b8b97cd844333b607c275b7933"
+      "url": "https://github.com/OneDrop3D/mises-a-jour/releases/download/multibook-v0.6.57/Multibook_0.6.57_amd64.deb",
+      "name": "Multibook_0.6.57_amd64.deb",
+      "size": 14231958,
+      "sha256": "c6c3f3f8602b99156593fd759f58b5b4aed95fe538be98e789c86850be7f3995"
     },
     "linux-x64-rpm": {
-      "url": "https://github.com/OneDrop3D/mises-a-jour/releases/download/multibook-v0.6.54/Multibook-0.6.54-1.x86_64.rpm",
-      "name": "Multibook-0.6.54-1.x86_64.rpm",
-      "size": 14153772,
-      "sha256": "74f9e42852c553da011169332d51a6dcf022763652bbf726797761647f258053"
+      "url": "https://github.com/OneDrop3D/mises-a-jour/releases/download/multibook-v0.6.57/Multibook-0.6.57-1.x86_64.rpm",
+      "name": "Multibook-0.6.57-1.x86_64.rpm",
+      "size": 14209277,
+      "sha256": "79cda01acf4d2a0ec42130982ffe1a785268a19796d70752ee1533e267c65349"
     }
   }
 }
