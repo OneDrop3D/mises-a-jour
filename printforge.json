@@ -20,22 +20,22 @@
       "sha256": "6de7f426a164d8ef4da63ae50438c6dbd5c888351fab58c3a8e5d3f1308b525d"
     },
     "linux-x64-appimage": {
-      "url": "https://github.com/OneDrop3D/mises-a-jour/releases/download/printforge-v0.1.18/OneDrop-PrintForge_0.1.18_amd64.AppImage",
-      "name": "OneDrop-PrintForge_0.1.18_amd64.AppImage",
-      "size": 93886968,
-      "sha256": "c5ec01d92af20149523cbebbe8a40f608a9491d8efe700059469dbb9ba472443"
+      "url": "https://github.com/OneDrop3D/mises-a-jour/releases/download/printforge-v0.1.19/OneDrop-PrintForge_0.1.19_amd64.AppImage",
+      "name": "OneDrop-PrintForge_0.1.19_amd64.AppImage",
+      "size": 93882872,
+      "sha256": "1aa9cdee2c5636498d1e1e68664548a884bbbd860c9c47c23c5039f2ef89c17c"
     },
     "linux-x64-deb": {
-      "url": "https://github.com/OneDrop3D/mises-a-jour/releases/download/printforge-v0.1.18/OneDrop-PrintForge_0.1.18_amd64.deb",
-      "name": "OneDrop-PrintForge_0.1.18_amd64.deb",
-      "size": 4418680,
-      "sha256": "12a988f052ed8c5b87c69ed948a2e55bdb76c03622b286f26be57ee18b29280d"
+      "url": "https://github.com/OneDrop3D/mises-a-jour/releases/download/printforge-v0.1.19/OneDrop-PrintForge_0.1.19_amd64.deb",
+      "name": "OneDrop-PrintForge_0.1.19_amd64.deb",
+      "size": 4418836,
+      "sha256": "6c072fe01471c78f48ceb2bcdca77a940356708152d1f0f9f6ce4502d156f65d"
     },
     "linux-x64-rpm": {
-      "url": "https://github.com/OneDrop3D/mises-a-jour/releases/download/printforge-v0.1.18/OneDrop-PrintForge-0.1.18-1.x86_64.rpm",
-      "name": "OneDrop-PrintForge-0.1.18-1.x86_64.rpm",
-      "size": 4423866,
-      "sha256": "bea67b50e7213bf038348b44e840c8ad51fb06680fa7c59e3543899cd895bd1b"
+      "url": "https://github.com/OneDrop3D/mises-a-jour/releases/download/printforge-v0.1.19/OneDrop-PrintForge-0.1.19-1.x86_64.rpm",
+      "name": "OneDrop-PrintForge-0.1.19-1.x86_64.rpm",
+      "size": 4424030,
+      "sha256": "427b5dfcc7c7e0768d288ccd1e6848908d05ef973925665cfb8784577b7a496a"
     }
   }
 }
