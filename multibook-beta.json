@@ -12,6 +12,12 @@
       "name": "Multibook-0.6.58-windows-x64-installateur.exe",
       "size": 12235700,
       "sha256": "0e077361d77102c190edb455f836507a42ff324f54a66f88e50de95c6669d773"
+    },
+    "macos-arm64": {
+      "url": "https://github.com/OneDrop3D/mises-a-jour/releases/download/multibook-v0.6.58/Multibook-0.6.58-mac-arm64.dmg",
+      "name": "Multibook-0.6.58-mac-arm64.dmg",
+      "size": 15706944,
+      "sha256": "052483b83adfd0baa0711a48da333fb39b704a1c2a39de3ef8a757d144d5ba32"
     }
   }
 }
