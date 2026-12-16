@@ -18,6 +18,24 @@
       "name": "Multibook-0.6.58-mac-arm64.dmg",
       "size": 15706944,
       "sha256": "052483b83adfd0baa0711a48da333fb39b704a1c2a39de3ef8a757d144d5ba32"
+    },
+    "linux-x64-appimage": {
+      "url": "https://github.com/OneDrop3D/mises-a-jour/releases/download/multibook-v0.6.58/Multibook_0.6.58_amd64.AppImage",
+      "name": "Multibook_0.6.58_amd64.AppImage",
+      "size": 92318200,
+      "sha256": "dbcde008342057086d1105c43b30b036473a5e484f30e309bb6e198d8e830b90"
+    },
+    "linux-x64-deb": {
+      "url": "https://github.com/OneDrop3D/mises-a-jour/releases/download/multibook-v0.6.58/Multibook_0.6.58_amd64.deb",
+      "name": "Multibook_0.6.58_amd64.deb",
+      "size": 14305616,
+      "sha256": "6502cbe654afcaca3384f9a726bfc1514704cbce7c014434681e7c1623d20ac8"
+    },
+    "linux-x64-rpm": {
+      "url": "https://github.com/OneDrop3D/mises-a-jour/releases/download/multibook-v0.6.58/Multibook-0.6.58-1.x86_64.rpm",
+      "name": "Multibook-0.6.58-1.x86_64.rpm",
+      "size": 14284547,
+      "sha256": "c670c03304736c36a38a3de5be501c478cdbab1de585c0bb5a279e4e3a44e661"
     }
   }
 }
