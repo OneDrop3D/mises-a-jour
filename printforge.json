@@ -2,10 +2,10 @@
   "schema": 1,
   "product": "printforge",
   "channel": "stable",
-  "version": "0.1.30",
-  "date": "2026-12-16",
-  "notes": "# OneDrop PrintForge 0.1.30 — nouveautés\n\n- **Stylo, tester un stylo** : dans Ma trousse, « Tester ce stylo » trace 6 essais numérotés en gros : pointe (remplissage), appui, vitesse ou écriture. Choisissez le plus beau numéro : le réglage va dans le stylo, avec Annuler. Quatre tests tiennent sur une feuille.\n- **Stylo, Mes profils** : un profil de stylo à vous garde aussi ses réglages des ronds (accélération dans les courbes, coupe des ronds et des longs traits) quand PrintForge redémarre.\n- **Stylo, vitesses** : plus de plafond logiciel. Le tracé et le stylo levé vont jusqu'à 350 mm/s, la limite de l'imprimante (au-dessus de 150 mm/s, il faut le firmware od3d-9.1.0.52 ou plus récent ; en mode silencieux, l'imprimante plafonne à 160 mm/s et 2 500 mm/s²). Chaque stylo a aussi son accélération (500 à 10 000 mm/s², 1 500 d'office), écrite dans le fichier ; la durée annoncée en tient compte.\n- **Stylo, tester un stylo** : le test de vitesse trace six traits sur toute la largeur de la feuille, assez longs pour que chaque vitesse soit vraiment atteinte (de la moitié au triple de celle du stylo, jusqu'à 350 mm/s). Nouveau test d'accélération : six zigzags à angles vifs, de 1 000 à 10 000 mm/s². Pour ces deux tests, la question devient « Quel est le plus rapide encore beau ? », et la fenêtre d'envoi dit si le firmware de l'imprimante plafonne encore à 150 mm/s.\n- **Stylo, régler un stylo** : dans Ma trousse, « Régler ce stylo » règle tout ce qui se juge sur le papier, en deux feuilles de 4 bandes : vitesse, appui, pointe et levée, puis accélération, ronds, attente à la pose et écriture (la 2e feuille est tracée avec vos réponses de la 1re, l'accélération à la vitesse choisie). Les essais de vitesse et d'accélération restent en haut de la feuille, loin de la vitre. Une question par bande, six gros boutons, « Arrêter là » garde les réponses déjà données, Annuler. À la fin, le stylo prend les valeurs et un profil à son nom est enregistré dans « Mes profils ». La force du calage dépend du type de stylo choisi. Un test ou un réglage en cours est gardé (changement de langue, redémarrage) : en commencer un autre demande d'abord s'il faut l'abandonner. « Tester ce stylo » propose aussi les nouveaux tests seuls (ronds, attente, levée).\n- **Stylo, ajouter un stylo** : « Ajouter un stylo » demande « Quel stylo ? » en trois grands choix : Feutre, Stylo bille (Bic) ou Autre (feutre large, marqueur, crayon, pointe fine, et vos profils). Le nom et la couleur sont déjà remplis. Puis « Régler ce stylo maintenant ? » : Oui trace les feuilles de réglage, Plus tard dit où les retrouver.\n- **Android** : PrintForge existe pour les téléphones et tablettes Android (fichier .apk), avec les mêmes fonctions que sur ordinateur. La clé USB et le câble du MMU demandent un ordinateur : l’application le dit en une ligne, à leur place. « Ouvrir avec » aussi : sur Android, un projet s’ouvre par Projet › Ouvrir…, et une imprimante qui change d’adresse se relie de nouveau par son code.\n- **Téléphone et pliant** : sur téléphone (Z Flip 8, Z Fold 8 fermé), les onglets passent en bas, la feuille du Stylo prend toute la largeur, la scène et les réglages s’ouvrent en tiroirs par deux boutons. Sur un pliant ouvert (Z Fold 8 et 8 Ultra) ou une petite tablette, la feuille et les réglages sont côte à côte, et à demi plié chacun a son pan.\n- **Au doigt** : pincer pour zoomer et glisser à deux doigts, sur la feuille et dans l’aperçu ; appui long sur un objet pour son menu ⋯ ; « Choisir plusieurs » pour aligner, répartir et grouper sans touche Maj ; boutons et poignées de 44 px. Sur Android, la touche Retour ferme d’abord le tiroir, le menu ou la fenêtre ouverts.\n- **Envoyer par Prusa Connect** : dans le menu Envoyer du Stylo, et proposé quand l’imprimante ne répond pas (vous êtes sur un autre réseau). Le fichier est enregistré, puis Prusa Connect s’ouvre : choisissez l’imprimante et ce fichier. C’est Prusa qui chiffre l’envoi.\n- **Windows et Linux** : un projet ouvert par « Ouvrir avec » pendant que PrintForge tourne va dans l’application déjà ouverte, au lieu d’en lancer une seconde.\n- **Raccourcis, pour le ClickDeck** : Cmd/Ctrl + 1 à 5 ouvrent les onglets. Dans l'atelier Stylo, Cmd/Ctrl + T ajoute un texte, Cmd/Ctrl + Entrée ouvre l'envoi de la feuille, Cmd/Ctrl + = et − zooment, Cmd/Ctrl + 0 ajuste. Les infobulles les montrent.",
-  "page": "https://github.com/OneDrop3D/mises-a-jour/releases/tag/printforge-v0.1.30",
+  "version": "0.1.31",
+  "date": "2026-12-17",
+  "notes": "# OneDrop PrintForge 0.1.31 — nouveautés",
+  "page": "https://github.com/OneDrop3D/mises-a-jour/releases/tag/printforge-v0.1.31",
   "files": {
     "windows-x64": {
       "url": "https://github.com/OneDrop3D/mises-a-jour/releases/download/printforge-v0.1.30/OneDrop-PrintForge_0.1.30_x64-setup.exe",
@@ -14,10 +14,10 @@
       "sha256": "b0c41ceb44817f5eda8848be0b1d22c7df16f277702b12450e22d5560c354d34"
     },
     "macos-arm64": {
-      "url": "https://github.com/OneDrop3D/mises-a-jour/releases/download/printforge-v0.1.30/OneDrop-PrintForge-0.1.30-mac-arm64.dmg",
-      "name": "OneDrop-PrintForge-0.1.30-mac-arm64.dmg",
-      "size": 3958730,
-      "sha256": "fa79b90e283e1fb0e7281f9e12d13dd6b037a4e8516fb630d32445270ee2a12e"
+      "url": "https://github.com/OneDrop3D/mises-a-jour/releases/download/printforge-v0.1.31/OneDrop-PrintForge-0.1.31-mac-arm64.dmg",
+      "name": "OneDrop-PrintForge-0.1.31-mac-arm64.dmg",
+      "size": 3956547,
+      "sha256": "6b6236ceec33048a81f7d81699e9856039b44e85c109325a77b012ff7901fc58"
     },
     "linux-x64-appimage": {
       "url": "https://github.com/OneDrop3D/mises-a-jour/releases/download/printforge-v0.1.30/OneDrop-PrintForge_0.1.30_amd64.AppImage",
