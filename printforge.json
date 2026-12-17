@@ -8,10 +8,10 @@
   "page": "https://github.com/OneDrop3D/mises-a-jour/releases/tag/printforge-v0.1.31",
   "files": {
     "windows-x64": {
-      "url": "https://github.com/OneDrop3D/mises-a-jour/releases/download/printforge-v0.1.30/OneDrop-PrintForge_0.1.30_x64-setup.exe",
-      "name": "OneDrop-PrintForge_0.1.30_x64-setup.exe",
-      "size": 3364210,
-      "sha256": "b0c41ceb44817f5eda8848be0b1d22c7df16f277702b12450e22d5560c354d34"
+      "url": "https://github.com/OneDrop3D/mises-a-jour/releases/download/printforge-v0.1.31/OneDrop-PrintForge_0.1.31_x64-setup.exe",
+      "name": "OneDrop-PrintForge_0.1.31_x64-setup.exe",
+      "size": 3361123,
+      "sha256": "c28e948a7d976c5aad90ae5b3aef8969de8019ff055b97717cb5ecc014ddffd6"
     },
     "macos-arm64": {
       "url": "https://github.com/OneDrop3D/mises-a-jour/releases/download/printforge-v0.1.31/OneDrop-PrintForge-0.1.31-mac-arm64.dmg",
