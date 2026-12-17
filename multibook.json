@@ -2,10 +2,10 @@
   "schema": 1,
   "product": "multibook",
   "channel": "stable",
-  "version": "0.6.61",
+  "version": "0.6.62",
   "date": "2026-12-17",
-  "notes": "# Multibook 0.6.61 — nouveautés\n\n- **Widgets du Mac** : « Aujourd’hui », « Devoirs » et « Cahiers » démarrent enfin ; ils s’arrêtaient dès que macOS les lançait, et la galerie ne les proposait pas (clic droit sur le bureau › Modifier les widgets).\n- **Tableaux** : un double ou un triple clic reste dans sa case. Ce qu’on tapait ensuite, ou un simple Gras, vidait aussi la case voisine, parfois deux lignes entières.\n- **Tableaux** : toutes les cases choisies se colorent, même sur une ligne rayée ou une case de couleur.\n- **Tableaux** : Retour arrière au début du texte qui suit un tableau ne le verse plus dans la dernière case.\n- **Curseur d’écriture** : il défile avec le texte et passe sous la barre du bas et le ruban, comme lui. Une sélection affichée sous un menu s’arrête aussi aux bords de la feuille.\n- **Barre du bas** : les cases du correcteur et de la langue sont centrées ; le carré blanc qui entourait les petites icônes après l’ouverture d’un classeur a disparu.",
-  "page": "https://github.com/OneDrop3D/mises-a-jour/releases/tag/multibook-v0.6.61",
+  "notes": "# Multibook 0.6.62 — nouveautés\n\n- **Tableaux** : les colonnes ne bougent plus pendant qu’on écrit ; elles se règlent sur le texte quand on quitte le tableau. Une colonne ajoutée a tout de suite une largeur normale.\n- **Tableaux** : coller une case copiée d’un triple clic n’ajoute plus de colonne vide et n’efface plus la case voisine.\n- **Tableaux** : une sélection qui va d’un tableau au texte d’après colore les cases en entier ; taper ou effacer ne verse plus ce texte dans une case.\n- **Curseur d’écriture** : il reste avec le texte quand macOS propose la fin d’un mot en gris.\n- **Thème sombre** : un texte surligné se lit enfin, dans la feuille et sur les boutons des styles (Marqueur, Définition) ; sa couleur s’assombrit sous les lettres.\n- **Info-bulles** : elles ne se posent plus sur un menu ouvert, ni pendant qu’on tire un bouton, ni juste après.\n- **Barre du haut** : les trois points du bouton « Plus » sont au centre de leur case.\n- **Outils** : une conversion n’affiche plus deux fois le même résultat.",
+  "page": "https://github.com/OneDrop3D/mises-a-jour/releases/tag/multibook-v0.6.62",
   "files": {
     "macos-arm64": {
       "url": "https://github.com/OneDrop3D/mises-a-jour/releases/download/multibook-v0.6.61/Multibook-0.6.61-mac-arm64.dmg",
@@ -26,22 +26,22 @@
       "sha256": "057a678cf1aa7c9bd42925b3cb5a6394c44476d2cbc2e77286d9c08fea97d305"
     },
     "linux-x64-appimage": {
-      "url": "https://github.com/OneDrop3D/mises-a-jour/releases/download/multibook-v0.6.61/Multibook_0.6.61_amd64.AppImage",
-      "name": "Multibook_0.6.61_amd64.AppImage",
-      "size": 92391928,
-      "sha256": "574bc5ce8b71e18033f129a96c3dcc4f063028eb84513e576d77fe1e93c027fd"
+      "url": "https://github.com/OneDrop3D/mises-a-jour/releases/download/multibook-v0.6.62/Multibook_0.6.62_amd64.AppImage",
+      "name": "Multibook_0.6.62_amd64.AppImage",
+      "size": 92396024,
+      "sha256": "cd67b586cbede099a85aa6eacb36eae1772e1174dfb17c14792df7a237fd71e9"
     },
     "linux-x64-deb": {
-      "url": "https://github.com/OneDrop3D/mises-a-jour/releases/download/multibook-v0.6.61/Multibook_0.6.61_amd64.deb",
-      "name": "Multibook_0.6.61_amd64.deb",
-      "size": 14404444,
-      "sha256": "1d8723cb5dd1d95aff9171f3122d5e2b2f32e2a21472cf89f70775e107997960"
+      "url": "https://github.com/OneDrop3D/mises-a-jour/releases/download/multibook-v0.6.62/Multibook_0.6.62_amd64.deb",
+      "name": "Multibook_0.6.62_amd64.deb",
+      "size": 14399806,
+      "sha256": "9745d81e238f1db3f77165a1069f5c3a0bf7b54faeac0cb08e27764720c971eb"
     },
     "linux-x64-rpm": {
-      "url": "https://github.com/OneDrop3D/mises-a-jour/releases/download/multibook-v0.6.61/Multibook-0.6.61-1.x86_64.rpm",
-      "name": "Multibook-0.6.61-1.x86_64.rpm",
-      "size": 14376011,
-      "sha256": "8a6bb6db615a186a90559178f6c105b4d31fe546a9430612909dd803d4a31464"
+      "url": "https://github.com/OneDrop3D/mises-a-jour/releases/download/multibook-v0.6.62/Multibook-0.6.62-1.x86_64.rpm",
+      "name": "Multibook-0.6.62-1.x86_64.rpm",
+      "size": 14376316,
+      "sha256": "32c6ea6a611e1f7b9b245e54e86f629411fc25044781c58e660ecd48c16da1f4"
     }
   }
 }
