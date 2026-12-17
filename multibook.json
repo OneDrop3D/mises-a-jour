@@ -2,10 +2,10 @@
   "schema": 1,
   "product": "multibook",
   "channel": "stable",
-  "version": "0.6.60",
+  "version": "0.6.61",
   "date": "2026-12-17",
-  "notes": "# Multibook 0.6.60 — nouveautés\n\n- **Carte mentale** : refaite de zéro sur le modèle de XMind. Tapez pour écrire dans l’idée choisie, Tab pour une sous-idée, Entrée pour la suivante ; deux « + » font la même chose à la souris.\n- **Carte mentale** : quinze structures (carte, logique, accolades, organigramme, arbre, frise, causes et effet, tableau, fiches), pour toute la carte ou une seule branche, six styles et onze suites de couleurs.\n- **Carte mentale** : relations fléchées entre deux idées, cadres, résumés, idées flottantes, marqueurs, notes, étiquettes, liens, images et formules.\n- **Carte mentale** : glissez une idée pour la ranger ailleurs, ou loin de tout pour la détacher ; zoom, promenade, sélection de plusieurs idées, copier et coller un plan.\n- **Carte mentale** : vue en plan pour écrire vite, et présentation en plein écran, une branche après l’autre.\n- **Cartes XMind** : notes, marqueurs, relations, cadres, résumés et idées flottantes d’un fichier XMind s’affichent et se modifient ; avant, ils étaient gardés sans être montrés.\n- **Partager** : un bouton en haut à droite envoie ce que vous avez sous les yeux par AirDrop, message ou e-mail, en PDF, Word, Markdown ou tel quel ; aussi au clic droit dans l’arbre, et dans le menu Fichier de la bureautique. L’agenda et les paquets de cartes se partagent aussi.\n- **Bouton « Autre »** : on y crée aussi une carte mentale, un schéma, une figure de géométrie, des cartes mémoire, ou on ajoute une vidéo.\n- **Impression** : une carte mentale s’imprime et s’exporte entière, plus seulement la partie visible.\n- **Réviser et jeux** : « Cahiers », « Bureautique », une recherche ou un fichier ouvert depuis l’ordinateur s’affichent tout de suite ; ils s’ouvraient derrière l’écran.\n- **Papier de la feuille** : les vignettes du quadrillé et du Seyès montrent toutes leurs lignes.\n- **Retour aux cahiers** : l’arborescence arrive avec la page quand on quitte la bureautique, ou quand on rouvre son volet ; elle restait vide un moment.\n- **Animations** : tout va plus vite, des menus aux fenêtres, d’un cahier à l’autre comme à la création d’un document.\n- **Tableaux** : les « + » qui ajoutent une ligne ou une colonne sont passés dans les marges, et les poignées ne couvrent plus le texte autour du tableau.\n- **Documents** : une sélection qui passe d’une page à l’autre ne colore plus l’espace entre les deux.\n- **Formes & liens** : les vignettes des formes sont nettes ; elles semblaient désactivées.\n- **Thème sombre** : les courbes et les figures de géométrie changent de couleurs en même temps que le reste.",
-  "page": "https://github.com/OneDrop3D/mises-a-jour/releases/tag/multibook-v0.6.60",
+  "notes": "# Multibook 0.6.61 — nouveautés\n\n- **Widgets du Mac** : « Aujourd’hui », « Devoirs » et « Cahiers » démarrent enfin ; ils s’arrêtaient dès que macOS les lançait, et la galerie ne les proposait pas (clic droit sur le bureau › Modifier les widgets).\n- **Tableaux** : un double ou un triple clic reste dans sa case. Ce qu’on tapait ensuite, ou un simple Gras, vidait aussi la case voisine, parfois deux lignes entières.\n- **Tableaux** : toutes les cases choisies se colorent, même sur une ligne rayée ou une case de couleur.\n- **Tableaux** : Retour arrière au début du texte qui suit un tableau ne le verse plus dans la dernière case.\n- **Curseur d’écriture** : il défile avec le texte et passe sous la barre du bas et le ruban, comme lui. Une sélection affichée sous un menu s’arrête aussi aux bords de la feuille.\n- **Barre du bas** : les cases du correcteur et de la langue sont centrées ; le carré blanc qui entourait les petites icônes après l’ouverture d’un classeur a disparu.",
+  "page": "https://github.com/OneDrop3D/mises-a-jour/releases/tag/multibook-v0.6.61",
   "files": {
     "macos-arm64": {
       "url": "https://github.com/OneDrop3D/mises-a-jour/releases/download/multibook-v0.6.60/Multibook-0.6.60-mac-arm64.dmg",
@@ -14,10 +14,10 @@
       "sha256": "8fb01900d8cbd26d25c7ac9d015167c01b2411df96eb2e2c7f93fa6ba4e5d11a"
     },
     "windows-x64": {
-      "url": "https://github.com/OneDrop3D/mises-a-jour/releases/download/multibook-v0.6.60/Multibook-0.6.60-windows-x64-installateur.exe",
-      "name": "Multibook-0.6.60-windows-x64-installateur.exe",
-      "size": 12337378,
-      "sha256": "079a944ae5eb9c735f414d1646addc3aef8e772a7e5cbd2cf8812432ab442cda"
+      "url": "https://github.com/OneDrop3D/mises-a-jour/releases/download/multibook-v0.6.61/Multibook-0.6.61-windows-x64-installateur.exe",
+      "name": "Multibook-0.6.61-windows-x64-installateur.exe",
+      "size": 12342336,
+      "sha256": "98769a9cac1cafa39515e4677039fa5b7645d7031515689aa1543db0fb0139d0"
     },
     "android-arm64": {
       "url": "https://github.com/OneDrop3D/mises-a-jour/releases/download/multibook-v0.6.20/Multibook-0.6.20-android.apk",
