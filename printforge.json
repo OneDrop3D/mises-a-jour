@@ -2,10 +2,10 @@
   "schema": 1,
   "product": "printforge",
   "channel": "stable",
-  "version": "0.1.31",
-  "date": "2026-12-17",
-  "notes": "# OneDrop PrintForge 0.1.31 — nouveautés",
-  "page": "https://github.com/OneDrop3D/mises-a-jour/releases/tag/printforge-v0.1.31",
+  "version": "0.1.32",
+  "date": "2026-12-20",
+  "notes": "# OneDrop PrintForge 0.1.32 — nouveautés",
+  "page": "https://github.com/OneDrop3D/mises-a-jour/releases/tag/printforge-v0.1.32",
   "files": {
     "windows-x64": {
       "url": "https://github.com/OneDrop3D/mises-a-jour/releases/download/printforge-v0.1.31/OneDrop-PrintForge_0.1.31_x64-setup.exe",
@@ -14,10 +14,10 @@
       "sha256": "c28e948a7d976c5aad90ae5b3aef8969de8019ff055b97717cb5ecc014ddffd6"
     },
     "macos-arm64": {
-      "url": "https://github.com/OneDrop3D/mises-a-jour/releases/download/printforge-v0.1.31/OneDrop-PrintForge-0.1.31-mac-arm64.dmg",
-      "name": "OneDrop-PrintForge-0.1.31-mac-arm64.dmg",
-      "size": 3956547,
-      "sha256": "6b6236ceec33048a81f7d81699e9856039b44e85c109325a77b012ff7901fc58"
+      "url": "https://github.com/OneDrop3D/mises-a-jour/releases/download/printforge-v0.1.32/OneDrop-PrintForge-0.1.32-mac-arm64.dmg",
+      "name": "OneDrop-PrintForge-0.1.32-mac-arm64.dmg",
+      "size": 3955059,
+      "sha256": "031cd490264e2d255413b06263482ee977bf4fe0eab77e55f67fb931c378c42f"
     },
     "linux-x64-appimage": {
       "url": "https://github.com/OneDrop3D/mises-a-jour/releases/download/printforge-v0.1.31/OneDrop-PrintForge_0.1.31_amd64.AppImage",
