@@ -2,10 +2,10 @@
   "schema": 1,
   "product": "multibook",
   "channel": "stable",
-  "version": "0.6.63",
+  "version": "0.6.64",
   "date": "2026-12-22",
-  "notes": "# Multibook 0.6.63 — nouveautés\n\n- **IA** : un seul choix « Avec… » pour toute l'application (cet ordinateur, une IA reliée par une clé, ou votre chat habituel).\n- **IA** : sélectionnez un passage dans une feuille, un document ou un PDF, puis l'étoile : expliquer, corriger, reformuler, simplifier, résumer, ou poser votre question. La réponse remplace le passage ou se pose dessous.\n- **IA** : l'assistant lit aussi le PDF, la feuille de calcul et la présentation ouverts, et `//` propose ses actions (`//résumer`, `//corriger`…).\n- **Réglages** : l'assistant et les IA en ligne sont réunis sur une seule page.\n- **PDF en document** : les formules deviennent de vraies équations, les figures gardent leur place à côté du texte, et la fenêtre de conversion est plus simple.\n- **Documents** : le curseur garde sa place en changeant de document, `Cmd+Z` ne saute plus d'étape après une mise en page, l'en-tête de la première page se modifie, et le numéro de page ne recouvre plus le pied.\n- **Documents** : Multibook prévient avant de remplacer un fichier Word ou OpenDocument dont il ne sait pas tout réécrire.\n- **Documents** : les tableaux, les citations et les polices des fichiers importés (Word, OpenDocument, RTF du Mac) gardent leur allure.\n- **Thème sombre** : les textes foncés, les cases claires et les passages surlignés d'un document importé restent lisibles.\n- **Lisibilité** : textes secondaires plus foncés, textes plus grands dans les menus et les réglages, titres de rubrique sans majuscules, moins de pointillés ; l'agenda du mois est une seule grille.\n- **Boutons** : un bouton du haut ne reste plus allumé, ni son explication ouverte, quand on passe dans une autre application.\n- **Documents** : la police est automatique (Arial) dans les documents texte, sauf choix contraire dans les réglages ; un fichier reçu garde la sienne, et le nombre de pages ne change plus avec le zoom.\n- **Correcteur** : « hause » propose « hausse », « evidement » « évidemment », « bcp » « beaucoup » : 7 600 mots courants du collège et du lycée passent devant les mots rares.\n- **Correcteur** : dans une phrase en français, « object », « corp » ou « marriage » sont soulignés, même si l'anglais les connaît.\n- **Correcteur** : un nom propre répété (un personnage, une marque) n'est plus souligné, et il est proposé pour ses variantes.\n- **Langues** : une ligne courte en anglais, en espagnol ou dans une autre langue du cahier est reconnue dès deux mots.",
-  "page": "https://github.com/OneDrop3D/mises-a-jour/releases/tag/multibook-v0.6.63",
+  "notes": "# Multibook 0.6.64 — nouveautés\n\n- **Multibook demande environ deux fois moins de travail à l'ordinateur** : changer de cahier, de thème, ouvrir le volet, les Paramètres ou la Bureautique répond plus vite, surtout sur un petit PC.\n- **Animations** : plus courtes et bien plus légères. En mode Léger (celui des PC), tout s'ouvre et se ferme aussitôt ; sur Mac, l'effet génie est plus vif et un tiers plus léger.\n- **Ouverture** : l'interface s'affiche plus vite. Sous Windows, la fenêtre paraît dès le double-clic, sans attendre que tout soit prêt.\n- **Mémoire** : l'interface en prend environ un quart de moins, et sous Windows elle en rend quand vous passez dans une autre application.\n- **Correcteur** : les suggestions arrivent plus vite.\n- **Couleur d'accent** : la couleur fixe choisie dans les Paramètres est respectée dès l'ouverture.",
+  "page": "https://github.com/OneDrop3D/mises-a-jour/releases/tag/multibook-v0.6.64",
   "files": {
     "macos-arm64": {
       "url": "https://github.com/OneDrop3D/mises-a-jour/releases/download/multibook-v0.6.63/Multibook-0.6.63-mac-arm64.dmg",
@@ -26,22 +26,22 @@
       "sha256": "057a678cf1aa7c9bd42925b3cb5a6394c44476d2cbc2e77286d9c08fea97d305"
     },
     "linux-x64-appimage": {
-      "url": "https://github.com/OneDrop3D/mises-a-jour/releases/download/multibook-v0.6.63/Multibook_0.6.63_amd64.AppImage",
-      "name": "Multibook_0.6.63_amd64.AppImage",
-      "size": 92473848,
-      "sha256": "2961fac4ec3c4c63dc15f6c379dcfbf7eeb510c52595721c780bb48bad7f2d0d"
+      "url": "https://github.com/OneDrop3D/mises-a-jour/releases/download/multibook-v0.6.64/Multibook_0.6.64_amd64.AppImage",
+      "name": "Multibook_0.6.64_amd64.AppImage",
+      "size": 93444600,
+      "sha256": "6b2d707502d10dec979459c5fc6e92744ca4bc647470e3181d1ddfbcd7c8fca3"
     },
     "linux-x64-deb": {
-      "url": "https://github.com/OneDrop3D/mises-a-jour/releases/download/multibook-v0.6.63/Multibook_0.6.63_amd64.deb",
-      "name": "Multibook_0.6.63_amd64.deb",
-      "size": 14464078,
-      "sha256": "09be75901c22fecb396df380338c8d5e20eb6e0c3e212236cd63839c27574473"
+      "url": "https://github.com/OneDrop3D/mises-a-jour/releases/download/multibook-v0.6.64/Multibook_0.6.64_amd64.deb",
+      "name": "Multibook_0.6.64_amd64.deb",
+      "size": 15606582,
+      "sha256": "f7de8fa9dd29f98264d5a0d3c11f3879c53317443e058adcb2e3bc9c9802512c"
     },
     "linux-x64-rpm": {
-      "url": "https://github.com/OneDrop3D/mises-a-jour/releases/download/multibook-v0.6.63/Multibook-0.6.63-1.x86_64.rpm",
-      "name": "Multibook-0.6.63-1.x86_64.rpm",
-      "size": 14440750,
-      "sha256": "fe04ee6cc5d01263c8ca329a2e682caec58971b3a3f9115d4950090716db982c"
+      "url": "https://github.com/OneDrop3D/mises-a-jour/releases/download/multibook-v0.6.64/Multibook-0.6.64-1.x86_64.rpm",
+      "name": "Multibook-0.6.64-1.x86_64.rpm",
+      "size": 15584228,
+      "sha256": "56b97ae93a66087c5d8551cadcd43d24daf56df34c244698d57c5f330ce32956"
     }
   }
 }
