@@ -2,16 +2,16 @@
   "schema": 1,
   "product": "multibook",
   "channel": "stable",
-  "version": "0.6.64",
+  "version": "0.6.65",
   "date": "2026-12-22",
-  "notes": "# Multibook 0.6.64 — nouveautés\n\n- **Multibook demande environ deux fois moins de travail à l'ordinateur** : changer de cahier, de thème, ouvrir le volet, les Paramètres ou la Bureautique répond plus vite, surtout sur un petit PC.\n- **Animations** : plus courtes et bien plus légères. En mode Léger (celui des PC), tout s'ouvre et se ferme aussitôt ; sur Mac, l'effet génie est plus vif et un tiers plus léger.\n- **Ouverture** : l'interface s'affiche plus vite. Sous Windows, la fenêtre paraît dès le double-clic, sans attendre que tout soit prêt.\n- **Mémoire** : l'interface en prend environ un quart de moins, et sous Windows elle en rend quand vous passez dans une autre application.\n- **Correcteur** : les suggestions arrivent plus vite.\n- **Couleur d'accent** : la couleur fixe choisie dans les Paramètres est respectée dès l'ouverture.",
-  "page": "https://github.com/OneDrop3D/mises-a-jour/releases/tag/multibook-v0.6.64",
+  "notes": "# Multibook 0.6.65 — nouveautés\n\n- **Ouverture immédiate sur Mac** : Multibook sort du Dock dès le clic, tel que vous l'avez laissé, pendant que la page se charge derrière. L'effet est aussi plus court.\n- **Lancement plus rapide sur tous les systèmes** : le démarrage du programme fait moins de travail.\n- **Correction** : à l'ouverture, la liste des feuilles n'apparaît plus vide et le cahier a tout de suite sa couleur.",
+  "page": "https://github.com/OneDrop3D/mises-a-jour/releases/tag/multibook-v0.6.65",
   "files": {
     "macos-arm64": {
-      "url": "https://github.com/OneDrop3D/mises-a-jour/releases/download/multibook-v0.6.64/Multibook-0.6.64-mac-arm64.dmg",
-      "name": "Multibook-0.6.64-mac-arm64.dmg",
-      "size": 15896898,
-      "sha256": "8e3ce964c1bee5e82f38076aabedc30ac3eec480b0f1f35d3e9cd699442a1c6e"
+      "url": "https://github.com/OneDrop3D/mises-a-jour/releases/download/multibook-v0.6.65/Multibook-0.6.65-mac-arm64.dmg",
+      "name": "Multibook-0.6.65-mac-arm64.dmg",
+      "size": 15774589,
+      "sha256": "a9267feafe3c6d488027480fbaff6de23d845892b39234e5a49bd67eca86caf1"
     },
     "windows-x64": {
       "url": "https://github.com/OneDrop3D/mises-a-jour/releases/download/multibook-v0.6.63/Multibook-0.6.63-windows-x64-installateur.exe",
