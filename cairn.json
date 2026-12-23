@@ -30,6 +30,12 @@
       "name": "Cairn_0.1.6_x64-setup.exe",
       "size": 7399267,
       "sha256": "f02215d97f32b7dc294ec96e3acc9fd7d71cd863f937bb150c17bba9eb6c7d2f"
+    },
+    "android-arm64": {
+      "url": "https://github.com/OneDrop3D/mises-a-jour/releases/download/cairn-v0.1.10/Cairn-0.1.10-android.apk",
+      "name": "Cairn-0.1.10-android.apk",
+      "size": 33568463,
+      "sha256": "a74dd3adcdf8895ee9c1ceab9cf09ffd38f4740776c06835c7040e358e3ece92"
     }
   }
 }
