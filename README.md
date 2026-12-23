@@ -6,16 +6,16 @@ Gratuit, sans compte et sans clé : téléchargez, installez, c'est prêt.
 ## Télécharger
 
 <!-- telechargements:debut -->
-**Version 0.6.65**, publiée le 2026-12-22.
+**Version 0.6.66**, publiée le 2026-12-23.
 
 | Système | Téléchargement | Taille |
 |---|---|---|
 | Mac (Apple Silicon) | [Multibook-0.6.65-mac-arm64.dmg](https://github.com/OneDrop3D/mises-a-jour/releases/download/multibook-v0.6.65/Multibook-0.6.65-mac-arm64.dmg) | 16 Mo |
 | Windows 64 bits | [Multibook-0.6.63-windows-x64-installateur.exe](https://github.com/OneDrop3D/mises-a-jour/releases/download/multibook-v0.6.63/Multibook-0.6.63-windows-x64-installateur.exe) | 12 Mo |
 | Android | [Multibook-0.6.20-android.apk](https://github.com/OneDrop3D/mises-a-jour/releases/download/multibook-v0.6.20/Multibook-0.6.20-android.apk) | 82 Mo |
-| Linux (AppImage) | [Multibook_0.6.65_amd64.AppImage](https://github.com/OneDrop3D/mises-a-jour/releases/download/multibook-v0.6.65/Multibook_0.6.65_amd64.AppImage) | 93 Mo |
-| Linux (.deb : Ubuntu, Debian) | [Multibook_0.6.65_amd64.deb](https://github.com/OneDrop3D/mises-a-jour/releases/download/multibook-v0.6.65/Multibook_0.6.65_amd64.deb) | 15 Mo |
-| Linux (.rpm : Fedora) | [Multibook-0.6.65-1.x86_64.rpm](https://github.com/OneDrop3D/mises-a-jour/releases/download/multibook-v0.6.65/Multibook-0.6.65-1.x86_64.rpm) | 15 Mo |
+| Linux (AppImage) | [Multibook_0.6.66_amd64.AppImage](https://github.com/OneDrop3D/mises-a-jour/releases/download/multibook-v0.6.66/Multibook_0.6.66_amd64.AppImage) | 94 Mo |
+| Linux (.deb : Ubuntu, Debian) | [Multibook_0.6.66_amd64.deb](https://github.com/OneDrop3D/mises-a-jour/releases/download/multibook-v0.6.66/Multibook_0.6.66_amd64.deb) | 16 Mo |
+| Linux (.rpm : Fedora) | [Multibook-0.6.66-1.x86_64.rpm](https://github.com/OneDrop3D/mises-a-jour/releases/download/multibook-v0.6.66/Multibook-0.6.66-1.x86_64.rpm) | 16 Mo |
 <!-- telechargements:fin -->
 
 Cliquez sur le fichier de votre système. Aucune inscription n'est demandée. Ensuite, Multibook

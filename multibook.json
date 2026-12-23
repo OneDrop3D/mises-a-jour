@@ -2,10 +2,10 @@
   "schema": 1,
   "product": "multibook",
   "channel": "stable",
-  "version": "0.6.65",
-  "date": "2026-12-22",
-  "notes": "# Multibook 0.6.65 — nouveautés\n\n- **Ouverture immédiate sur Mac** : Multibook sort du Dock dès le clic, tel que vous l'avez laissé, pendant que la page se charge derrière. L'effet est aussi plus court.\n- **Lancement plus rapide sur tous les systèmes** : le démarrage du programme fait moins de travail.\n- **Correction** : à l'ouverture, la liste des feuilles n'apparaît plus vide et le cahier a tout de suite sa couleur.",
-  "page": "https://github.com/OneDrop3D/mises-a-jour/releases/tag/multibook-v0.6.65",
+  "version": "0.6.66",
+  "date": "2026-12-23",
+  "notes": "# Multibook 0.6.66 — nouveautés\n\n- **Votre IA fait de vrais documents** : reliée à Multibook (Paramètres › IA et voix › Abonnements IA), elle crée des documents texte, des présentations et des classeurs dans vos cahiers, les regarde, les corrige et les convertit en PDF, Word, PowerPoint ou Excel. Plus besoin d'installer un autre logiciel.\n- **PDF protégés** : retirez le mot de passe d'un PDF, changez-le ou mettez-en un. Un PDF ouvert avec un mot de passe le garde quand vous l'enregistrez.\n- **Export PDF** : une présentation sort en 16:9 et un document en paysage sort en paysage, au lieu d'une feuille A4 debout.\n- **Toutes les animations sur tous les PC** : sous Windows, menus, fenêtres et vues sortent de leur bouton même sur un petit ordinateur, avec un effet bien plus léger. Un PC à carte graphique récente garde en plus le flou et les grandes ombres.\n- **Petits PC** : avec 4 Go de mémoire, Multibook rend la sienne quelques secondes après que vous passez dans une autre application.\n- **Correction** : sur une installation neuve, le premier document d'un cahier s'enregistre.\n- **Lecteur de livres** : lecture par pages ou en défilement, plein écran d’une touche, réglage de la police, de l’interligne, des marges et du fond, reprise à l’endroit exact, signets, surlignages, notes et recherche.\n- **Livre audio** : le bouton « Écouter » lit le livre et tourne la page en suivant la voix, avec reprise à la phrase près.\n- **Mes livres** : les livres ouverts, avec couverture et avancée, à reprendre d’un clic.\n- **Nouveaux formats de livres** : FB2, CBZ (bandes dessinées), TXT, HTML, MOBI et AZW3 sans protection, en plus de l’EPUB.\n- **PDF** : « Lecture confortable » recompose le texte comme un livre, et la lecture à voix haute ne lit plus les numéros de page ni les titres répétés en haut des pages.\n- **Interface téléphone** : une seule colonne, la navigation en bas, la mise en forme au-dessus du clavier et le geste retour d’Android qui revient d’un écran.\n- **Liseuses à encre électronique** : noir sur blanc, aucune animation, des listes qui avancent page par page et un rafraîchissement complet réglable.\n- **Voix Multibook** : une voix naturelle en français, dix timbres, à télécharger en un clic (150 à 180 Mo) ; elle marche sans Ollama, sur Mac, Windows, Linux et Android.\n- **Lire à voix haute sans rien installer** : la voix de l'appareil lit tout de suite (Mac, Windows, iPad, Android), la meilleure voix française d'abord.\n- **Vitesse de lecture** : de 0,7 à 2.",
+  "page": "https://github.com/OneDrop3D/mises-a-jour/releases/tag/multibook-v0.6.66",
   "files": {
     "macos-arm64": {
       "url": "https://github.com/OneDrop3D/mises-a-jour/releases/download/multibook-v0.6.65/Multibook-0.6.65-mac-arm64.dmg",
@@ -26,22 +26,22 @@
       "sha256": "057a678cf1aa7c9bd42925b3cb5a6394c44476d2cbc2e77286d9c08fea97d305"
     },
     "linux-x64-appimage": {
-      "url": "https://github.com/OneDrop3D/mises-a-jour/releases/download/multibook-v0.6.65/Multibook_0.6.65_amd64.AppImage",
-      "name": "Multibook_0.6.65_amd64.AppImage",
-      "size": 93313528,
-      "sha256": "bc5ad2486d6fcfad99f7bd6612b1a7d86e277c7d9ddd6fc705a09004b8816871"
+      "url": "https://github.com/OneDrop3D/mises-a-jour/releases/download/multibook-v0.6.66/Multibook_0.6.66_amd64.AppImage",
+      "name": "Multibook_0.6.66_amd64.AppImage",
+      "size": 93952504,
+      "sha256": "89ce27e4f5cd8e83dd0da9655bab5d0e1d564604506c7ce66382bce435796397"
     },
     "linux-x64-deb": {
-      "url": "https://github.com/OneDrop3D/mises-a-jour/releases/download/multibook-v0.6.65/Multibook_0.6.65_amd64.deb",
-      "name": "Multibook_0.6.65_amd64.deb",
-      "size": 15426316,
-      "sha256": "4ebf37523125522b8f45a9e09f42dd05fd835557a91635648844078e8295e275"
+      "url": "https://github.com/OneDrop3D/mises-a-jour/releases/download/multibook-v0.6.66/Multibook_0.6.66_amd64.deb",
+      "name": "Multibook_0.6.66_amd64.deb",
+      "size": 16133220,
+      "sha256": "57e481d8080f0da78efb722ab15830fe41a95746afaea9fd24bd9ba474ae4962"
     },
     "linux-x64-rpm": {
-      "url": "https://github.com/OneDrop3D/mises-a-jour/releases/download/multibook-v0.6.65/Multibook-0.6.65-1.x86_64.rpm",
-      "name": "Multibook-0.6.65-1.x86_64.rpm",
-      "size": 15405069,
-      "sha256": "ad7f3f15eb6d794616aa7d2ea360ac79d2cd50f243254ae5aead1bc253a4de18"
+      "url": "https://github.com/OneDrop3D/mises-a-jour/releases/download/multibook-v0.6.66/Multibook-0.6.66-1.x86_64.rpm",
+      "name": "Multibook-0.6.66-1.x86_64.rpm",
+      "size": 16110873,
+      "sha256": "a0a03e70d8798125bf913bc6f88ecbc9e0be22ed7aadc12ca41697c5eec7d71e"
     }
   }
 }
