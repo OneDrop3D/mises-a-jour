@@ -2,16 +2,16 @@
   "schema": 1,
   "product": "cairn",
   "channel": "stable",
-  "version": "0.1.11",
+  "version": "0.1.12",
   "date": "2026-12-23",
-  "notes": "# Cairn 0.1.11 — nouveautés\n\n- **Conversation plus claire** : vos questions à droite dans une bulle, les réponses de Cairn à gauche avec son nom et le modèle qui a répondu ; « Nouvelle conversation » est un vrai bouton en haut à gauche.\n- **Tâche et souvenir** : le bouton d’envoi devient un « + ».\n- **Cantine** : écrivez « réserve la cantine jeudi et vendredi » (ou « la semaine prochaine ») dans Discuter : Cairn réserve sur l’Espace famille Alise et vérifie. Vos assistants IA reliés peuvent le faire aussi. Personne ne peut payer, recharger, retirer de l’argent ou annuler un repas par Cairn.\n- **Cantine sur le téléphone** : Réglages › Cantine › « Aussi sur mes autres appareils » envoie vos accès, chiffrés, au téléphone choisi ; il réserve ensuite seul, ordinateur éteint. L’interrupteur coupé les y efface.\n- **Clavier du téléphone** : la barre du bas s’efface pendant que vous écrivez, et le clavier se range quand la question part.\n- **Téléphone relié à un ordinateur qui suit lui-même un autre** : la question lui est transmise, au lieu de « cet appareil n’est pas un hub ».\n- **Messages en bas de la fenêtre** : ils s’effacent après quelques secondes.\n- **Relier un téléphone** : « Scanner le QR code » dans Cairn (Réglages › Rejoindre), sans copier ni coller ; visé par l’appareil photo du téléphone, le QR code ouvre Cairn.\n- **Contacts du téléphone** : Messages › « Reprendre les contacts du téléphone » les ajoute à Cairn, puis les suit à chaque ouverture ; un champ permet d’en chercher un.\n- **Recherche par le sens sur Android** : elle s’installe aussi sur le téléphone (Mémoire), pour chercher sans l’ordinateur.\n- **Bulle sur Mac** : rien n’est plus caché par l’encoche, et la lumière fait toujours le tour de l’écran entier.\n- **Explications animées** : demandez « comment relier mon téléphone ? », « comment réserver la cantine ? », « comment reprendre mes contacts ? » ou « comment garder un Reel ? » : Cairn montre les étapes une par une, avec l’endroit où appuyer. Pause, retour et « Revoir » à volonté.",
-  "page": "https://github.com/OneDrop3D/mises-a-jour/releases/tag/cairn-v0.1.11",
+  "notes": "# Cairn 0.1.12 — nouveautés\n\n- **Mémoire rangée par rayons** : Tout, Reels, Photos, Documents, Pages, Notes. Un Reel est une fiche avec son image, un titre court et un thème (Cuisine, Sport, Bricolage…) ; sa description n’est plus mélangée aux notes.\n- **Cairn comprend vos Reels** : le modèle local de l’ordinateur leur donne un titre, un thème et un résumé, sans rien envoyer en ligne (Réglages › Capture). Vous pouvez changer le thème.\n- **Un Reel tient dans l’écran du téléphone** : l’image, le résumé et les boutons se voient d’un coup ; « Voir plus » déplie la description.\n- **Cantine, plusieurs jours** : un calendrier à cocher dans la réponse, avec les jours déjà réservés ; toucher « lun. » coche tous les lundis. Cairn comprend « le mois prochain », « tout janvier sauf le mercredi », « tous les lundis de janvier ».\n- **Correction** : un modèle ne peut plus répondre à la place de Cairn quand on parle de réserver la cantine, ni écrire qu’une chose est faite.\n- **Sons** : de petits sons de bois et de pierre accompagnent les explications animées, les questions, les réponses et les réglages ; plus doux la nuit, muets si le téléphone est en silencieux. Réglages › Apparence pour les couper.",
+  "page": "https://github.com/OneDrop3D/mises-a-jour/releases/tag/cairn-v0.1.12",
   "files": {
     "macos-arm64": {
-      "url": "https://github.com/OneDrop3D/mises-a-jour/releases/download/cairn-v0.1.11/Cairn-0.1.11-mac-arm64.dmg",
-      "name": "Cairn-0.1.11-mac-arm64.dmg",
-      "size": 13765580,
-      "sha256": "c5a2358163dfcba04382a2969bb167fa8af79dfb331f6948b8c942b2865cef7d"
+      "url": "https://github.com/OneDrop3D/mises-a-jour/releases/download/cairn-v0.1.12/Cairn-0.1.12-mac-arm64.dmg",
+      "name": "Cairn-0.1.12-mac-arm64.dmg",
+      "size": 13848957,
+      "sha256": "2c415b25efde1807ac70117ca7b901a60c5b0081289f59b199e661238827ee39"
     },
     "linux-x64-appimage": {
       "url": "https://github.com/OneDrop3D/mises-a-jour/releases/download/cairn-v0.1.4/Cairn_0.1.4_amd64.AppImage",
