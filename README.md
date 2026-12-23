@@ -10,7 +10,7 @@ Gratuit, sans compte et sans clé : téléchargez, installez, c'est prêt.
 
 | Système | Téléchargement | Taille |
 |---|---|---|
-| Mac (Apple Silicon) | [Multibook-0.6.65-mac-arm64.dmg](https://github.com/OneDrop3D/mises-a-jour/releases/download/multibook-v0.6.65/Multibook-0.6.65-mac-arm64.dmg) | 16 Mo |
+| Mac (Apple Silicon) | [Multibook-0.6.66-mac-arm64.dmg](https://github.com/OneDrop3D/mises-a-jour/releases/download/multibook-v0.6.66/Multibook-0.6.66-mac-arm64.dmg) | 16 Mo |
 | Windows 64 bits | [Multibook-0.6.63-windows-x64-installateur.exe](https://github.com/OneDrop3D/mises-a-jour/releases/download/multibook-v0.6.63/Multibook-0.6.63-windows-x64-installateur.exe) | 12 Mo |
 | Android | [Multibook-0.6.20-android.apk](https://github.com/OneDrop3D/mises-a-jour/releases/download/multibook-v0.6.20/Multibook-0.6.20-android.apk) | 82 Mo |
 | Linux (AppImage) | [Multibook_0.6.66_amd64.AppImage](https://github.com/OneDrop3D/mises-a-jour/releases/download/multibook-v0.6.66/Multibook_0.6.66_amd64.AppImage) | 94 Mo |
