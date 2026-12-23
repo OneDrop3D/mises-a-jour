@@ -20,10 +20,10 @@
       "sha256": "6ef3a2ab649546c59eb71cdc80aa400b00d87769e212ba66479aa7da5c4c09b7"
     },
     "android-arm64": {
-      "url": "https://github.com/OneDrop3D/mises-a-jour/releases/download/multibook-v0.6.20/Multibook-0.6.20-android.apk",
-      "name": "Multibook-0.6.20-android.apk",
-      "size": 82387676,
-      "sha256": "057a678cf1aa7c9bd42925b3cb5a6394c44476d2cbc2e77286d9c08fea97d305"
+      "url": "https://github.com/OneDrop3D/mises-a-jour/releases/download/multibook-v0.6.66/Multibook-0.6.66-android.apk",
+      "name": "Multibook-0.6.66-android.apk",
+      "size": 45946232,
+      "sha256": "74c9ab36b0e5b8c9f3f4f61d592ff5a74d4c498acd8ec0cd6f0e091ef7651c10"
     },
     "linux-x64-appimage": {
       "url": "https://github.com/OneDrop3D/mises-a-jour/releases/download/multibook-v0.6.66/Multibook_0.6.66_amd64.AppImage",
