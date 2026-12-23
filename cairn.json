@@ -34,8 +34,8 @@
     "android-arm64": {
       "url": "https://github.com/OneDrop3D/mises-a-jour/releases/download/cairn-v0.1.10/Cairn-0.1.10-android.apk",
       "name": "Cairn-0.1.10-android.apk",
-      "size": 33568463,
-      "sha256": "a74dd3adcdf8895ee9c1ceab9cf09ffd38f4740776c06835c7040e358e3ece92"
+      "size": 33972296,
+      "sha256": "3e9e09ee69c4168ad1bdaf3f25a9453e12347714aaf3784f786bb7743957f716"
     }
   }
 }
