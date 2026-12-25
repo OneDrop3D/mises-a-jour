@@ -32,10 +32,10 @@
       "sha256": "371867cd8a9b0b23984b5b97488c3edc993909a4b3e56fe21945aa8a3d8f6846"
     },
     "android-arm64": {
-      "url": "https://github.com/OneDrop3D/mises-a-jour/releases/download/cairn-v0.1.13/Cairn-0.1.13-android.apk",
-      "name": "Cairn-0.1.13-android.apk",
-      "size": 34248094,
-      "sha256": "550ceadbe95201441d452ed2294be72795b44d6d6628510efee6c2585ff27692"
+      "url": "https://github.com/OneDrop3D/mises-a-jour/releases/download/cairn-v0.1.14/Cairn-0.1.14-android.apk",
+      "name": "Cairn-0.1.14-android.apk",
+      "size": 34272518,
+      "sha256": "7ac9b77086e3b7e890aa9577d3b451b991cc82f633271f8b33ed06eac26d9f1f"
     }
   }
 }
