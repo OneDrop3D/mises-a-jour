@@ -8,10 +8,10 @@
   "page": "https://github.com/OneDrop3D/mises-a-jour/releases/tag/cairn-v0.1.15",
   "files": {
     "macos-arm64": {
-      "url": "https://github.com/OneDrop3D/mises-a-jour/releases/download/cairn-v0.1.14/Cairn-0.1.14-mac-arm64.dmg",
-      "name": "Cairn-0.1.14-mac-arm64.dmg",
-      "size": 14371036,
-      "sha256": "d3653ffd8270204ec50bd4d61a14f4c8aba7f166fe479c0100f2da3df62a330c"
+      "url": "https://github.com/OneDrop3D/mises-a-jour/releases/download/cairn-v0.1.15/Cairn-0.1.15-mac-arm64.dmg",
+      "name": "Cairn-0.1.15-mac-arm64.dmg",
+      "size": 14627943,
+      "sha256": "5729e5fdd646593259a4c9333caefbff89166e575a67788f9c0902f03f8d43b8"
     },
     "linux-x64-appimage": {
       "url": "https://github.com/OneDrop3D/mises-a-jour/releases/download/cairn-v0.1.13/Cairn_0.1.13_amd64.AppImage",
