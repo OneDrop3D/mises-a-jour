@@ -8,10 +8,10 @@
   "page": "https://github.com/OneDrop3D/mises-a-jour/releases/tag/printforge-v0.1.34",
   "files": {
     "windows-x64": {
-      "url": "https://github.com/OneDrop3D/mises-a-jour/releases/download/printforge-v0.1.33/OneDrop-PrintForge_0.1.33_x64-setup.exe",
-      "name": "OneDrop-PrintForge_0.1.33_x64-setup.exe",
-      "size": 3745654,
-      "sha256": "d7f8a02490c67f40c726b04911f9ea23ab7e419eb3ff7c9a365b6a158308a1a6"
+      "url": "https://github.com/OneDrop3D/mises-a-jour/releases/download/printforge-v0.1.34/OneDrop-PrintForge_0.1.34_x64-setup.exe",
+      "name": "OneDrop-PrintForge_0.1.34_x64-setup.exe",
+      "size": 3733944,
+      "sha256": "8b0bf4b7b84264004a5944e637df33c5b6ac328eb77b421c53f3eeda3140b887"
     },
     "macos-arm64": {
       "url": "https://github.com/OneDrop3D/mises-a-jour/releases/download/printforge-v0.1.34/OneDrop-PrintForge-0.1.34-mac-arm64.dmg",
