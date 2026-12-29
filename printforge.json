@@ -2,10 +2,10 @@
   "schema": 1,
   "product": "printforge",
   "channel": "stable",
-  "version": "0.1.36",
+  "version": "0.1.37",
   "date": "2026-12-29",
-  "notes": "# OneDrop PrintForge 0.1.36 — nouveautés\n\n- **Vos pièces** : dans Réglages, activez ou désactivez ce que possède chaque imprimante (essuie-buse, courroies, joints, capot, aération, filtre). L’image 3D suit. Une CORE One simple peut recevoir les pièces de la Gen 2.\n- **Barre de gauche** : elle a maintenant la même largeur sur toutes les pages.",
-  "page": "https://github.com/OneDrop3D/mises-a-jour/releases/tag/printforge-v0.1.36",
+  "notes": "# OneDrop PrintForge 0.1.37 — nouveautés\n\n- **Grandes fenêtres** : les pages prennent toute la largeur, sans vide à droite. Sur un très grand écran, le texte et les images grandissent aussi.\n- **PrintForge OS** : c’est le nouveau nom du firmware OneDrop3D pour l’imprimante. L’écran de l’imprimante l’affichera avec une prochaine version du firmware.",
+  "page": "https://github.com/OneDrop3D/mises-a-jour/releases/tag/printforge-v0.1.37",
   "files": {
     "windows-x64": {
       "url": "https://github.com/OneDrop3D/mises-a-jour/releases/download/printforge-v0.1.36/OneDrop-PrintForge_0.1.36_x64-setup.exe",
@@ -14,10 +14,10 @@
       "sha256": "640468ec51645b3700f1c7b2f4a6b68cb4cb5f3206c72bf25732c1652a44da51"
     },
     "macos-arm64": {
-      "url": "https://github.com/OneDrop3D/mises-a-jour/releases/download/printforge-v0.1.36/OneDrop-PrintForge-0.1.36-mac-arm64.dmg",
-      "name": "OneDrop-PrintForge-0.1.36-mac-arm64.dmg",
-      "size": 11292495,
-      "sha256": "50d22deba79ae97d93f078c44a8f8a82be5d5fb85fbf7a1a941f3223057dccf1"
+      "url": "https://github.com/OneDrop3D/mises-a-jour/releases/download/printforge-v0.1.37/OneDrop-PrintForge-0.1.37-mac-arm64.dmg",
+      "name": "OneDrop-PrintForge-0.1.37-mac-arm64.dmg",
+      "size": 11293037,
+      "sha256": "85512e647294577a40d7278d56f4762f1034c85d7eedc161e94c49bf1cb99d38"
     },
     "linux-x64-appimage": {
       "url": "https://github.com/OneDrop3D/mises-a-jour/releases/download/printforge-v0.1.36/OneDrop-PrintForge_0.1.36_amd64.AppImage",
