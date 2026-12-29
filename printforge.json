@@ -2,10 +2,10 @@
   "schema": 1,
   "product": "printforge",
   "channel": "stable",
-  "version": "0.1.35",
+  "version": "0.1.36",
   "date": "2026-12-29",
-  "notes": "# OneDrop PrintForge 0.1.35 — nouveautés\n\n- **Nouvelle interface** : les pages sont rangées dans une barre à gauche (en bas sur téléphone), avec un accueil qui montre votre imprimante en 3D, son état et la suite.\n- **Plusieurs imprimantes** : ajoutez-en autant que vous voulez, donnez-leur un nom et un groupe, choisissez leur modèle, leur porte-bobine et leur filtre à air, dans Réglages.\n- **Envoyer** : un G-code peut partir vers une imprimante, un groupe ou toutes, l'une après l'autre.\n- **Manuel** : 12 guides en images, dont la première installation du firmware avec la clé USB préparée sur place.\n- **Entretien** : ce qu'il faut contrôler et quand, pour chaque imprimante, avec un rappel sur l'accueil.\n- **Langues** : l'accueil, le manuel, l'entretien et les réglages existent aussi en tchèque, allemand, espagnol, italien et polonais.",
-  "page": "https://github.com/OneDrop3D/mises-a-jour/releases/tag/printforge-v0.1.35",
+  "notes": "# OneDrop PrintForge 0.1.36 — nouveautés\n\n- **Vos pièces** : dans Réglages, activez ou désactivez ce que possède chaque imprimante (essuie-buse, courroies, joints, capot, aération, filtre). L’image 3D suit. Une CORE One simple peut recevoir les pièces de la Gen 2.\n- **Barre de gauche** : elle a maintenant la même largeur sur toutes les pages.",
+  "page": "https://github.com/OneDrop3D/mises-a-jour/releases/tag/printforge-v0.1.36",
   "files": {
     "windows-x64": {
       "url": "https://github.com/OneDrop3D/mises-a-jour/releases/download/printforge-v0.1.35/OneDrop-PrintForge_0.1.35_x64-setup.exe",
@@ -14,10 +14,10 @@
       "sha256": "9f5b6ff4d2181facc75a87e187b4e48454a1e6915fb999b1f0e0d54094b96235"
     },
     "macos-arm64": {
-      "url": "https://github.com/OneDrop3D/mises-a-jour/releases/download/printforge-v0.1.35/OneDrop-PrintForge-0.1.35-mac-arm64.dmg",
-      "name": "OneDrop-PrintForge-0.1.35-mac-arm64.dmg",
-      "size": 11287667,
-      "sha256": "9bea24c781e42294cb2650c543dd8ba5ba4ab8e3f1432a03ad22d1fc9393abc3"
+      "url": "https://github.com/OneDrop3D/mises-a-jour/releases/download/printforge-v0.1.36/OneDrop-PrintForge-0.1.36-mac-arm64.dmg",
+      "name": "OneDrop-PrintForge-0.1.36-mac-arm64.dmg",
+      "size": 11292495,
+      "sha256": "50d22deba79ae97d93f078c44a8f8a82be5d5fb85fbf7a1a941f3223057dccf1"
     },
     "linux-x64-appimage": {
       "url": "https://github.com/OneDrop3D/mises-a-jour/releases/download/printforge-v0.1.35/OneDrop-PrintForge_0.1.35_amd64.AppImage",
