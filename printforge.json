@@ -2,10 +2,10 @@
   "schema": 1,
   "product": "printforge",
   "channel": "stable",
-  "version": "0.1.37",
-  "date": "2026-12-29",
-  "notes": "# OneDrop PrintForge 0.1.37 — nouveautés\n\n- **Grandes fenêtres** : les pages prennent toute la largeur, sans vide à droite. Sur un très grand écran, le texte et les images grandissent aussi.\n- **PrintForge OS** : c’est le nouveau nom du firmware OneDrop3D pour l’imprimante. L’écran de l’imprimante l’affichera avec une prochaine version du firmware.",
-  "page": "https://github.com/OneDrop3D/mises-a-jour/releases/tag/printforge-v0.1.37",
+  "version": "0.1.38",
+  "date": "2026-12-30",
+  "notes": "# OneDrop PrintForge 0.1.38 — nouveautés\n\n- **Erreurs de l'imprimante** : quand le firmware a planté, PrintForge le dit dans un bandeau, avec le code, ce que c'est et quoi faire. « Copier » copie le rapport, « Envoyer le rapport » le montre en entier avant de l'envoyer.\n- **Rapports d'erreur** : rien ne part sans votre accord. Les rapports acceptés sont publics (GitHub, OneDrop3D/erreurs-firmware) ; les suivants partent alors seuls, et cela s'arrête dans Réglages.",
+  "page": "https://github.com/OneDrop3D/mises-a-jour/releases/tag/printforge-v0.1.38",
   "files": {
     "windows-x64": {
       "url": "https://github.com/OneDrop3D/mises-a-jour/releases/download/printforge-v0.1.37/OneDrop-PrintForge_0.1.37_x64-setup.exe",
@@ -14,10 +14,10 @@
       "sha256": "8372dd463d957cfa0a9cf64d3ac9fe0cf4dc3a0fd253737b9742f7ae2121ad27"
     },
     "macos-arm64": {
-      "url": "https://github.com/OneDrop3D/mises-a-jour/releases/download/printforge-v0.1.37/OneDrop-PrintForge-0.1.37-mac-arm64.dmg",
-      "name": "OneDrop-PrintForge-0.1.37-mac-arm64.dmg",
-      "size": 11293037,
-      "sha256": "85512e647294577a40d7278d56f4762f1034c85d7eedc161e94c49bf1cb99d38"
+      "url": "https://github.com/OneDrop3D/mises-a-jour/releases/download/printforge-v0.1.38/OneDrop-PrintForge-0.1.38-mac-arm64.dmg",
+      "name": "OneDrop-PrintForge-0.1.38-mac-arm64.dmg",
+      "size": 11309383,
+      "sha256": "0c328a75937f6eec8f3225127404deff1e4aa7c4336b7d6b2948817979293fcc"
     },
     "linux-x64-appimage": {
       "url": "https://github.com/OneDrop3D/mises-a-jour/releases/download/printforge-v0.1.37/OneDrop-PrintForge_0.1.37_amd64.AppImage",
