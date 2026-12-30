@@ -1,9 +1,9 @@
 # Règles de confidentialité — OneDrop3D
 
-*Dernière mise à jour : 26 octobre 2026*
+*Dernière mise à jour : 30 décembre 2026*
 
-OneDrop3D édite **Multibook** (application de notes), l'**application ClickDeck** et le
-firmware **ClickOS**. Cette page dit quelles données sont traitées, pourquoi, et comment
+OneDrop3D édite **Multibook** (application de notes), l'**application ClickDeck**, le
+firmware **ClickOS**, et **OneDrop PrintForge** avec son firmware pour imprimante 3D. Cette page dit quelles données sont traitées, pourquoi, et comment
 les faire supprimer.
 
 ## Vos notes et vos documents
@@ -26,6 +26,28 @@ Ces informations servent uniquement à vérifier la licence et à respecter la l
 d'appareils. Elles sont conservées dans un registre privé (GitHub) et transitent par un
 service de vérification (Cloudflare). Elles ne sont ni vendues, ni partagées, ni utilisées
 à des fins publicitaires. Un appareil inactif depuis 60 jours est retiré automatiquement.
+
+## Rapports d'erreur de PrintForge
+
+Quand le firmware OneDrop3D de votre imprimante plante ou s'arrête sur une erreur, PrintForge
+peut envoyer un rapport. **Rien ne part sans votre accord** : le rapport vous est montré en
+entier. Une fois l'accord donné, les suivants partent seuls ; vous le retirez dans les
+Réglages de PrintForge.
+
+**Le rapport devient public** : il est publié dans un ticket GitHub
+([OneDrop3D/erreurs-firmware](https://github.com/OneDrop3D/erreurs-firmware)), que tout le
+monde peut lire, pour que chacun puisse aider à corriger l'erreur.
+
+- **Il contient** : le code et le type de l'erreur, son endroit dans le programme, son message
+  technique, sa date, la version du firmware, le modèle de l'imprimante, la version de
+  PrintForge et votre système (par exemple « macos aarch64 »).
+- **Il ne contient jamais** : la clé de l'imprimante, votre Wi-Fi, son numéro de série, ses
+  adresses réseau (IP, MAC), son nom, ni le nom de vos fichiers. Aucun nom de personne ni
+  compte n'y est attaché.
+
+Le rapport passe par un service de Cloudflare. Comme tout serveur, ce service voit l'adresse IP
+qui l'appelle ; il s'en sert pour limiter les abus pendant une minute, et ne la garde pas. Un
+rapport publié peut être retiré sur demande.
 
 ## E-mails
 
