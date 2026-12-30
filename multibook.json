@@ -14,10 +14,10 @@
       "sha256": "6828b4804c09d3d9147f3f10a442b6950db104368021b21ec798047b1e65a3af"
     },
     "windows-x64": {
-      "url": "https://github.com/OneDrop3D/mises-a-jour/releases/download/multibook-v0.6.63/Multibook-0.6.63-windows-x64-installateur.exe",
-      "name": "Multibook-0.6.63-windows-x64-installateur.exe",
-      "size": 12385751,
-      "sha256": "6ef3a2ab649546c59eb71cdc80aa400b00d87769e212ba66479aa7da5c4c09b7"
+      "url": "https://github.com/OneDrop3D/mises-a-jour/releases/download/multibook-v0.6.72/Multibook-0.6.72-windows-x64-installateur.exe",
+      "name": "Multibook-0.6.72-windows-x64-installateur.exe",
+      "size": 13680985,
+      "sha256": "f36aa4d4e4ff4ba0d4816d0da3cf0105c34100b80ea0c471d7ea23925538c03c"
     },
     "android-arm64": {
       "url": "https://github.com/OneDrop3D/mises-a-jour/releases/download/multibook-v0.6.72/Multibook-0.6.72-android.apk",
